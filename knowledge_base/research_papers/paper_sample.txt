@@ -1,0 +1,1 @@
+This is a sample research note for embedding and retrieval testing.

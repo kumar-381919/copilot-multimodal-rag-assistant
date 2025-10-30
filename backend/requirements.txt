@@ -1,0 +1,13 @@
+flask
+pymongo
+python-dotenv
+langchain
+chromadb
+python-docx
+pdfplumber
+pandas
+openpyxl
+bcrypt
+pytest
+pytest-cov
+requests

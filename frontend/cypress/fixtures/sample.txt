@@ -1,0 +1,1 @@
+This is a small fixture used for upload tests.

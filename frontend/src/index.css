@@ -1,0 +1,54 @@
+html,body,#root{height:100%;margin:0;font-family:Arial, Helvetica, sans-serif;background:#f6f7fb}
+button{cursor:pointer}
+
+/* Auth form styling */
+.auth-page{display:flex;align-items:center;justify-content:center;height:100%;padding:24px}
+.auth-form{background:#fff;border:1px solid #e6e9ef;padding:24px;border-radius:8px;max-width:420px;width:100%;box-shadow:0 6px 18px rgba(20,30,60,0.08)}
+.auth-form h2{margin:0 0 12px;font-size:20px}
+.auth-form label{display:block;margin-bottom:10px;font-size:13px;color:#333}
+.auth-form input{display:block;width:100%;padding:8px 10px;margin-top:6px;border:1px solid #d7dbe6;border-radius:4px}
+.auth-form .error{color:#b00020;min-height:18px;margin:8px 0}
+.auth-actions{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.auth-actions .primary{background:#2563eb;color:#fff;border:none;padding:8px 14px;border-radius:4px}
+.auth-actions .link{color:#2563eb;text-decoration:none;font-size:13px}
+.auth-actions .link:hover{text-decoration:underline}
+
+/* Chat layout styling */
+.chat-layout{display:flex;height:100vh}
+.sessions-panel{width:320;border-right:1px solid #eee;padding:12px;background:#fafbff}
+.sessions-panel strong{display:block;margin-bottom:8px}
+.sessions-panel a{color:#2563eb;text-decoration:none}
+.sessions-panel a:hover{text-decoration:underline}
+.chat-area{flex:1;display:flex;flex-direction:column}
+.chat-area header{padding:12px;border-bottom:1px solid #eee;background:#fff}
+.chat-window{flex:1;padding:16px;overflow:auto;background:#fff}
+.upload-box{margin-top:12px}
+
+/* Message bubble styles: assistant left, user right */
+.msg{display:flex;margin-bottom:10px}
+.msg.assistant{justify-content:flex-start}
+.msg.user{justify-content:flex-end}
+.msg .bubble{max-width:72%;padding:10px 14px;border-radius:14px;background:#f1f5f9;color:#111;box-shadow:0 1px 2px rgba(16,24,40,0.04)}
+.msg.user .bubble{background:#2563eb;color:#fff}
+.msg.assistant .bubble{background:#eef2ff;color:#04122a}
+.msg .bubble p{margin:0}
+
+.chat-input .chat-text{resize:vertical;padding:8px;border:1px solid #e6e9ef;border-radius:6px}
+.chat-input button{margin-right:8px;padding:6px 12px;border-radius:6px;border:1px solid #d1d5db;background:#fff}
+.chat-input button[disabled]{opacity:0.6}
+
+/* bubble meta and copy button */
+.bubble{position:relative}
+.bubble-meta{position:absolute;right:8px;bottom:6px;display:flex;align-items:center;gap:8px}
+.copy-btn{background:#fff;border:1px solid #d1d5db;padding:4px 8px;border-radius:6px;font-size:12px;cursor:pointer}
+.copy-btn:hover{background:#f3f4f6}
+.spinner{font-size:12px;color:#6b7280;margin-left:6px}
+
+/* loader for Suspense fallback */
+.loader{padding:24px;text-align:center}
+
+/* Small responsive tweaks */
+@media (max-width:700px){
+	.sessions-panel{display:none}
+	.auth-form{max-width:360px}
+}
